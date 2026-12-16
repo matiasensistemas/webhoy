@@ -978,7 +978,7 @@
 
       // Enforce minimum spec threshold: 16GB+ RAM and 512GB+ storage
       const eligibleVideos = techVideos.filter(
-        video => Number(video.ramGb) >= 16 && Number(video.storageGb) >= 512
+        video => Number(video.ramGb) >= 12 && Number(video.storageGb) >= 256
       );
 
       const filteredVideos = eligibleVideos.filter(video => {
