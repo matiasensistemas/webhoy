@@ -1015,6 +1015,18 @@
         return true;
       });
 
+     function scrollToHashCard() {
+  const hash = decodeURIComponent(window.location.hash.replace('#', '')).trim();
+  if (!hash) return;
+
+  const target = document.getElementById(hash);
+  if (target) {
+    target.scrollIntoView({ behavior: 'smooth', block: 'center' });
+    target.style.boxShadow = '0 0 28px rgba(124, 92, 255, 0.45)';
+    setTimeout(() => { target.style.boxShadow = ''; }, 2500);
+  }
+}
+
       if (!filteredVideos.length) {
         galleryEl.innerHTML = '<p class="video-note">No hay videos cargados para este filtro todavía.</p>';
         return;
