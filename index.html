@@ -1025,7 +1025,11 @@
         const thumbUrl = `https://img.youtube.com/vi/${encodeURIComponent(video.id)}/hqdefault.jpg`;
 
         return `
-          <article class="video-card">
+          <const cardId = video.anchor || video.id;
+
+return `
+  <article class="video-card" id="${cardId}">
+          
             <div class="video-media" id="media-${video.id}">
               <button
                 class="video-thumb-btn"
